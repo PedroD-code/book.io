@@ -1,6 +1,6 @@
 const Livro = require('../Models/livros')
 const axios = require('axios')
-const LIMITE = 2;
+const LIMITE = 20;
 
 exports.listar = async (req, res) => {
     try {
